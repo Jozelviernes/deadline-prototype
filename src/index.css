@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@import "tailwindcss";
+
+:root {
+  --bg: #0B0E11;
+  --fg: #F5F3EE;
+  --muted: #64748B;
+  --line: #1e2433;
+
+  --glass: rgba(20, 24, 36, 0.55);
+  --glass-2: rgba(22, 27, 42, 0.72);
+
+  --brand: #7c3aed;
+  --success: #22c55e;
+  --danger: #ef4444;
+  --warning: #f59e0b;
+
+  --btn-bg: #1E2A44;
+  --btn-hover: #283B66;
+  --btn-border: #93A4C9;
+  --btn-text: #F5F3EE;
+  --btn-glow: rgba(140, 160, 255, 0.45);
+
+  --r-xl: 24px;
+  --r-lg: 18px;
+  --r-md: 14px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* === COMPONENTS === */
+
+.btn-bid {
+  background: linear-gradient(180deg, var(--btn-hover), var(--btn-bg));
+  color: var(--btn-text);
+  border: 1px solid var(--btn-border);
+  box-shadow: 0 0 14px var(--btn-glow);
+  border-radius: var(--r-md);
+  font-weight: 600;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-bid:hover {
+  background: linear-gradient(180deg, var(--btn-bg), var(--btn-hover));
+  box-shadow: 0 0 22px var(--btn-glow);
+}
+
+.btn-bid:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.glass {
+  background: var(--glass);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--line);
+}
+
+.glass-2 {
+  background: var(--glass-2);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--line);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--fg);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-ghost:hover {
+  background: var(--glass);
+}
+
+/* Calendar popover background */
+[data-slot="popover-content"] {
+  background: #0d1117 !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 12px !important;
+  padding: 0 !important;
+}
